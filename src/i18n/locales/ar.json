@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "wardrobe": "خزانة الملابس",
+    "scan": "مسح",
+    "history": "السجل",
+    "profile": "الملف الشخصي"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "signOut": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "welcomeBack": "مرحباً بعودتك",
+    "createAccount": "إنشاء حساب جديد"
+  },
+  "home": {
+    "title": "سمارت وير سكانر",
+    "subtitle": "تحليل الأقمشة بالذكاء الاصطناعي",
+    "recentScans": "عمليات المسح الأخيرة",
+    "scanNow": "مسح القماش",
+    "noScans": "لا توجد عمليات مسح بعد. ابدأ بمسح الأقمشة لرؤيتها هنا!"
+  },
+  "scan": {
+    "title": "مسح القماش",
+    "camera": "الكاميرا",
+    "gallery": "المعرض",
+    "qrCode": "رمز الاستجابة السريعة",
+    "selectMode": "اختر وضع المسح",
+    "capture": "التقاط",
+    "analyzing": "جاري تحليل القماش...",
+    "retake": "إعادة التقاط"
+  },
+  "analysis": {
+    "fabricType": "نوع القماش",
+    "qualityScore": "تقييم الجودة",
+    "brand": "العلامة التجارية",
+    "price": "السعر المقدر",
+    "careInstructions": "تعليمات العناية",
+    "durability": "المتانة",
+    "comfort": "الراحة",
+    "chemicalTreatments": "المعالجات الكيميائية",
+    "recommendations": "التوصيات",
+    "saveToWardrobe": "حفظ في خزانة الملابس"
+  },
+  "wardrobe": {
+    "title": "خزانة ملابسي",
+    "items": "العناصر",
+    "empty": "خزانة ملابسك فارغة",
+    "addItems": "ابدأ بمسح الأقمشة لبناء خزانة ملابسك"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "account": "الحساب",
+    "settings": "الإعدادات",
+    "language": "اللغة",
+    "notifications": "الإشعارات"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع"
+  }
+}

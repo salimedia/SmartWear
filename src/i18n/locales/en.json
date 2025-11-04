@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "home": "Home",
+    "wardrobe": "Wardrobe",
+    "scan": "Scan",
+    "history": "History",
+    "profile": "Profile"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account"
+  },
+  "home": {
+    "title": "SmartWear Scanner",
+    "subtitle": "AI-Powered Fabric Analysis",
+    "recentScans": "Recent Scans",
+    "scanNow": "Scan Fabric",
+    "noScans": "No scans yet. Start scanning fabrics to see them here!"
+  },
+  "scan": {
+    "title": "Scan Fabric",
+    "camera": "Camera",
+    "gallery": "Gallery",
+    "qrCode": "QR Code",
+    "selectMode": "Select Scan Mode",
+    "capture": "Capture",
+    "analyzing": "Analyzing fabric...",
+    "retake": "Retake"
+  },
+  "analysis": {
+    "fabricType": "Fabric Type",
+    "qualityScore": "Quality Score",
+    "brand": "Brand",
+    "price": "Estimated Price",
+    "careInstructions": "Care Instructions",
+    "durability": "Durability",
+    "comfort": "Comfort",
+    "chemicalTreatments": "Chemical Treatments",
+    "recommendations": "Recommendations",
+    "saveToWardrobe": "Save to Wardrobe"
+  },
+  "wardrobe": {
+    "title": "My Wardrobe",
+    "items": "Items",
+    "empty": "Your wardrobe is empty",
+    "addItems": "Start scanning fabrics to build your wardrobe"
+  },
+  "profile": {
+    "title": "Profile",
+    "account": "Account",
+    "settings": "Settings",
+    "language": "Language",
+    "notifications": "Notifications"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back"
+  }
+}
